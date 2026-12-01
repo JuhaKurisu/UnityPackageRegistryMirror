@@ -234,11 +234,11 @@
     "name":"com.unity.collab-proxy",
     "displayName":"Unity Version Control",
     "description":"The package gives you the ability to use Unity Version Control in the Unity editor. To use Unity Version Control, a subscription is required. Learn more about how you can get started for free by visiting https://unity.com/solutions/version-control",
-    "version":"2.14.0",
+    "version":"2.15.0",
     "dependencies":{
         
     },
-    "documentation":"https://docs.unity3d.com/Packages/com.unity.collab-proxy@2.14/manual/index.html"
+    "documentation":"https://docs.unity3d.com/Packages/com.unity.collab-proxy@2.15/manual/index.html"
 }
 ,
 "com.unity.collections":{
