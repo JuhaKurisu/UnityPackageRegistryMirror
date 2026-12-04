@@ -124,7 +124,7 @@
     "name":"com.unity.addressables.android",
     "displayName":"Addressables for Android",
     "description":"The Addressables for Android package is designed to work in conjunction with the Addressables package to support Play Asset Delivery and provides tools to pack Addressables groups into Android asset packs. This way you can take full advantage of asset pack based dynamic delivery, including Texture Compression Targeting support when it's enabled for your project.",
-    "version":"1.1.1",
+    "version":"1.1.2",
     "dependencies":{
         "com.unity.addressables":"2.3.16","com.unity.modules.androidjni":"1.0.0"
     },
@@ -476,7 +476,7 @@
     "name":"com.unity.inputsystem",
     "displayName":"Input System",
     "description":"A new input system which can be used as a more extensible and customizable alternative to Unity's classic input system in UnityEngine.Input.",
-    "version":"1.20.1",
+    "version":"1.20.2",
     "dependencies":{
         "com.unity.modules.uielements":"1.0.0"
     },
@@ -1191,9 +1191,9 @@
     "name":"com.unity.purchasing",
     "displayName":"In-App Purchasing",
     "description":"Unity In-App Purchasing (Unity IAP) allows you to sell digital content within your application. This package provides a unified API for handling in-app purchases across multiple platforms, including the Apple App Store and Google Play Store.\n\nUnity IAP also supports direct-to-consumer (D2C) sales, letting you sell to your players outside the app stores through your own webshop, with a shared product catalog across all of them. The in-game purchase flows are built to make it easy for you to comply with Apple and Google's policies for external purchases in supported regions (refer to Unity IAP documentation):\n\n ▪ A single API to access all supported stores, making it easier to manage your in-game economy.\n ▪ D2C sales through supported payment providers, who act as merchant of record so you don't take on tax, fraud or chargebacks.\n ▪ One product catalog shared across D2C providers that can be imported from Apple & Google.\n ▪ D2C purchase flows designed for Apple and Google's external purchase policies, by region.\n ▪ A free hosted webshop generated from your catalog.\n ▪ Reporting across app store and direct-to-consumer purchases in one place (Unity Analytics not required).\n ▪ Client-side receipt validation for the Apple App Store and Google Play.\n\nTo enable In-App Purchasing, install the package, then go to Services > In-App Purchasing > Configure.\n\nThis package collects data on your behalf as described in Unity's Developer Data framework. Collection can be managed per project in the Developer Data section of Project Settings in the Unity Dashboard.",
-    "version":"5.6.0",
+    "version":"5.6.1",
     "dependencies":{
-        "com.unity.ugui":"1.0.0","com.unity.services.core":"1.19.0","com.unity.modules.androidjni":"1.0.0","com.unity.services.deployment":"1.7.2","com.unity.modules.jsonserialize":"1.0.0","com.unity.modules.unitywebrequest":"1.0.0"
+        "com.unity.ugui":"1.0.0","com.unity.services.core":"1.19.1","com.unity.modules.androidjni":"1.0.0","com.unity.services.deployment":"1.7.2","com.unity.modules.jsonserialize":"1.0.0","com.unity.modules.unitywebrequest":"1.0.0"
     },
     "documentation":"https://docs.unity3d.com/Packages/com.unity.purchasing@5.6/manual/index.html"
 }
@@ -1213,7 +1213,7 @@
     "name":"com.unity.remote-config",
     "displayName":"Remote Config",
     "description":"Remote Config is a cloud service that lets you tune and customize your app over the air without requiring an update to your game.  You can use rules to enable or disable features, change the difficulty of your game or run special events to target specific audiences.  Campaigns control when updates are applied and to whom, while Unity manages delivery of your game content with minimal performance impact. \n\nRemote Config can be configured via the editor or through our public API’s.  Functionality includes: \n- Release new features without deploying code:\n   - Feature flagging\n   - Staged Rollouts\n   - Kill switch functionality\n   - Start & End Date\n   - Enable & disable rules\n- Personalized real-time segmentation with custom attributes\n   - Custom conditions for applying setting variants\n   - Device, user, game and other arbitrary attributes supporting\n- Reporting\n   - Tracing ID for decorating analytics events",
-    "version":"4.3.0",
+    "version":"4.3.1",
     "dependencies":{
         "com.unity.nuget.newtonsoft-json":"3.0.2","com.unity.remote-config-runtime":"4.0.4","com.unity.modules.unitywebrequest":"1.0.0"
     },
@@ -1433,9 +1433,9 @@
     "name":"com.unity.services.leaderboards",
     "displayName":"Leaderboards",
     "description":"Add socio-competitive elements to your game by allowing users to compete on leaderboards. Use the Leaderboards service to store, sort, and rank player scores powered by Unity Gaming Services.",
-    "version":"2.4.0",
+    "version":"2.4.1",
     "dependencies":{
-        "com.unity.services.core":"1.19.0","com.unity.services.deployment":"1.8.0","com.unity.services.authentication":"3.9.0"
+        "com.unity.services.core":"1.19.1","com.unity.services.deployment":"1.8.1","com.unity.services.authentication":"3.9.1"
     },
     "documentation":"https://docs.unity3d.com/Packages/com.unity.services.leaderboards@2.4/manual/index.html"
 }
@@ -1444,7 +1444,7 @@
     "name":"com.unity.services.levelplay",
     "displayName":"Ads Mediation",
     "description":"After you've installed the Ads Mediation package, create a LevelPlay account and complete your app's ad format integrations if you haven't done so already. Here are the next steps: https://docs.unity.com/grow/levelplay/sdk/unity/package-integration/\n\nIMPORTANT UPGRADE NOTES:\n\nBefore updating from Ads Mediation <9.0.0 (or levelplay.unitypackage) to Ads Mediation v9.0.0+, complete the following actions to migrate smoothly:\n\nPlease note: if you are using Developer Settings, you will need to back up your values and re-enter them once you have updated to the latest version of the SDK.\n\n1. In your Project window, locate the Assets/LevelPlay (or Assets/IronSource) folder. Delete this folder and its contents.\n2. In your Project window, locate the Assets/Mobile Dependency Resolver folder. If it exists, delete this folder and its contents.\n3. Return to the Ads Mediation package in Package Manager and install the latest version.\n4. Launch the LevelPlay Network Manager from the Ads Mediation top menu and reinstall network adapters.\n\nFor more information:\n\n▪ Migration guide: https://docs.unity.com/grow/levelplay/sdk/unity/migrate-to-9-0-0/\n▪ Troubleshooting steps: https://docs.unity.com/grow/dashboard/levelplay/troubleshoot\n\nPACKAGE DESCRIPTION:\n\nDrive higher revenue with the leading ads mediation platform from Unity. LevelPlay gives you access to a unified auction of all the leading SDK networks and bidders to maximize competition and increase your potential earnings. Serve a diverse mix of ad formats, get real time monetization data, A/B test adjustments to your ad strategy, and more.\n\nSupported platforms:\n\n▪ Android\n▪ iOS",
-    "version":"9.7.0",
+    "version":"9.7.1",
     "dependencies":{
         "com.unity.services.core":"1.15.1"
     },
@@ -1499,9 +1499,9 @@
     "name":"com.unity.services.multiplayer",
     "displayName":"Multiplayer Services",
     "description":"The Multiplayer Services package is a one-stop solution for adding multiplayer elements to a game developed in Unity. The Unity Gaming Services (UGS) Multiplayer services powers these capabilities to define how groups of players interact in your games.",
-    "version":"2.5.0",
+    "version":"2.5.1",
     "dependencies":{
-        "com.unity.transport":"2.7.4","com.unity.collections":"2.6.8","com.unity.services.qos":"1.5.1","com.unity.services.core":"1.19.0","com.unity.services.wire":"1.5.1","com.unity.services.deployment":"1.8.0","com.unity.nuget.newtonsoft-json":"3.2.2","com.unity.modules.unitywebrequest":"1.0.0","com.unity.services.authentication":"3.9.0"
+        "com.unity.transport":"2.7.4","com.unity.collections":"2.6.8","com.unity.services.qos":"1.5.1","com.unity.services.core":"1.19.1","com.unity.services.wire":"1.5.1","com.unity.services.deployment":"1.8.1","com.unity.nuget.newtonsoft-json":"3.2.2","com.unity.modules.unitywebrequest":"1.0.0","com.unity.services.authentication":"3.9.1"
     },
     "documentation":"https://docs.unity3d.com/Packages/com.unity.services.multiplayer@2.5/manual/index.html"
 }
@@ -1543,9 +1543,9 @@
     "name":"com.unity.services.tooling",
     "displayName":"Services Tooling",
     "description":"The tooling package provides deep editor integrations such as Config as Code for Unity Cloud services that don't have or need to have their own package.\n\nCurrently supported services:\n- Access Control\n- Game Overrides",
-    "version":"1.5.0",
+    "version":"1.5.1",
     "dependencies":{
-        "com.unity.services.core":"1.19.0","com.unity.services.deployment":"1.8.0","com.unity.services.authentication":"3.9.0"
+        "com.unity.services.core":"1.19.1","com.unity.services.deployment":"1.8.1","com.unity.services.authentication":"3.9.1"
     },
     "documentation":"https://docs.unity3d.com/Packages/com.unity.services.tooling@1.5/manual/index.html"
 }
