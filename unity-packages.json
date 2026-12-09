@@ -1070,7 +1070,7 @@
     "name":"com.unity.netcode",
     "displayName":"Netcode for Entities",
     "description":"Unity's Data Oriented Technology Stack (DOTS) multiplayer netcode layer - a high level netcode system built on entities. This package provides a foundation for creating networked multiplayer applications within DOTS.",
-    "version":"1.14.3",
+    "version":"1.14.4",
     "dependencies":{
         "com.unity.entities":"1.4.4","com.unity.transport":"2.5.3","com.unity.modules.animation":"1.0.0"
     },
